@@ -1,4 +1,4 @@
-# What questions would worst to be prototyped during a jam ? 
+# What questions would worst to be experimented ? 
 This page store a list of questions I need to experiment one day by an experimentation.
 
 
