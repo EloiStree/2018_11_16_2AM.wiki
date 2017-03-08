@@ -1,0 +1,1 @@
+Index of the ideas I would like to be implemented
