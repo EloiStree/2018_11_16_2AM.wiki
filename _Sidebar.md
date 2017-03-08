@@ -1,5 +1,5 @@
 # Index
 * [Ideas Box](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index)
-* [Suggestion Box](https://github.com/JamsCenter/2AM/wiki/Suggestion-Box-Index)
-* [Project Archive](https://github.com/JamsCenter/2AM/wiki/Projects-Archive-Index)
+* [Suggestions Box](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index)
+* [Projects Archive](https://github.com/JamsCenter/2AM/wiki/Projects-Archive-Index)
 * [Old Projects](https://github.com/JamsCenter/2AM/wiki/Old-Projects-Index)
