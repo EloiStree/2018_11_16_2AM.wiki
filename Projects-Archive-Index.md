@@ -5,12 +5,12 @@ You can also access to the resume history of all the projects & hackathons here:
 [https://docs.google.com/spreadsheets/d/1jFXu-cf5UtPJsm6NS1NtEXQOsrb1QyXG8zj-tuwZvFw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1jFXu-cf5UtPJsm6NS1NtEXQOsrb1QyXG8zj-tuwZvFw/edit?usp=sharing)  
 
 # Archive  
-## Sort by more recent  
-  
+* 14 January 2017: [Painting Jam Review](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki/WriteUp)
   
 
 #Incoming
-## Online but not centralized yet   
+
+## Online but not centralized yet
 * [JugglerMaster](https://primd.itch.io/the-juggler-is-a-master)    
 * [Accessibility Green Light](https://primd.itch.io/accessibility-green-light-allows-people-to-acquire-a-better-understanding-of-the-challenge-of-moving-through-the-built-environment-in-a-wheelchair)    
 * [Augmented Schedule](https://primd.itch.io/biff-virtual-trailer)    
@@ -25,6 +25,41 @@ You can also access to the resume history of all the projects & hackathons here:
 * [The Lost Beer](https://primd.itch.io/the-lost-beer)  
 * [Limonade](https://primd.itch.io/limonade)  
 * [JCVD](https://primd.itch.io/jcvd-)  
+* [Surfing Drone](https://www.youtube.com/watch?v=uQorfaBXCCU)  
+
+* [Atomic Waves](https://github.com/JamsCenter/Pinect)
+* [Lamoova AR](#)
+* Platinum Rift 2 Script  
+* Ghost In The SHell 2 Script  
+* Codingame Utility Tools  
+
+   
+* [UnityEmptyProject](#)
+* [Jams Center Unity Toolbox](#)
+* [Unity 360 Basic Tools](#)
+
+* [Desing Space Analytics Tracking Plug-in](https://primd.itch.io/jcvd-)  
+* [Cho'Gath VR in Java](https://i.ytimg.com/vi/NBmeOZrBcfc/hqdefault.jpg?custom=true&w=196&h=110&stc=true&jpg444=true&jpgq=90&sp=68&sigh=8SdaUbKc-lnixWODxShJSYt4lHs)  
 
 
+*   
+
+
+## Private project maybe public if not used
+* Augmented Metro
+* AR Banking
+
+
+## Vieo
+### PetchaKucha 20 x 20
+* What did I learn about 360 ? 
+### Lessons
+* You first VR Application ? 
+* What is VR ?
+
+### Sponsoring
+* Brotaru
+* VR Meetup
+* Hackathons of Belgium
+* Brussels VR Team
 
