@@ -41,25 +41,20 @@ You can also access to the resume history of all the projects & hackathons here:
 * [Desing Space Analytics Tracking Plug-in](https://primd.itch.io/jcvd-)  
 * [Cho'Gath VR in Java](https://i.ytimg.com/vi/NBmeOZrBcfc/hqdefault.jpg?custom=true&w=196&h=110&stc=true&jpg444=true&jpgq=90&sp=68&sigh=8SdaUbKc-lnixWODxShJSYt4lHs)  
 
-
-*   
-
-
-## Private project maybe public if not used
+## Background WIP
 * Augmented Metro
-* AR Banking
+* AR Mug
 
+## Video  
+### PetchaKucha 20 x 20  
+* What did I learn about 360 ?   
+### Lessons  
+* You first VR Application ?   
+* What is VR ?  
 
-## Vieo
-### PetchaKucha 20 x 20
-* What did I learn about 360 ? 
-### Lessons
-* You first VR Application ? 
-* What is VR ?
-
-### Sponsoring
-* Brotaru
-* VR Meetup
-* Hackathons of Belgium
-* Brussels VR Team
+### Sponsoring  
+* Brotaru 
+* VR Meetup  
+* Hackathons of Belgium  
+* Brussels VR Team  
 
