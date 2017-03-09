@@ -9,7 +9,7 @@ Represent links and draft about the idea I would like to implement.
 _If you are really interested in one idea. Feel free to talk about it with me_
 _[https://discord.gg/U4PpdEj](https://discord.gg/U4PpdEj)_
 
-### [Suggestion Box](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index)
+### [Suggestions Box](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index)
 You can found here some daft pages about idea some people suggest me to experiment.  
 
 ### [Research Wish List](https://github.com/JamsCenter/2AM/wiki/Research-Wish-List-Index)
