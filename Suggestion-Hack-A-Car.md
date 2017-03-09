@@ -3,7 +3,7 @@ Give the possibility to event organizers to propose a carpooling page.
 People would have a two click access to find or propose a car for the event.
 A merge between: EventBrite, Meet-up & BlaBlaCar
 
-**Example: **
+**Example:**  
 1. Jean want to organize a hackathon at Liège.  
 2. He registers his event on the website.  
 3. He integrates the button in his website.  
