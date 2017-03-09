@@ -11,28 +11,20 @@ You can also access to the resume history of all the projects & hackathons here:
 
 #Incoming
 ## Online but not centralized yet   
-[JugglerMaster](Link)
-[Accessibility Green Light](https://primd.itch.io/accessibility-green-light-allows-people-to-acquire-a-better-understanding-of-the-challenge-of-moving-through-the-built-environment-in-a-wheelchair)
-[Augmented Schedule](https://primd.itch.io/biff-virtual-trailer)
-[Blind Little Girl](https://primd.itch.io/blindlittlegirl)
-[Wolfenstein 3D VR](https://primd.itch.io/wolfenstein-3d-vr)
-[Blourak Destiny](https://primd.itch.io/blourak-destiny)
-[Jedi Training Simulator](Jedi Training Simulator)
-[app](link)
+* [JugglerMaster](https://primd.itch.io/the-juggler-is-a-master)    
+* [Accessibility Green Light](https://primd.itch.io/accessibility-green-light-allows-people-to-acquire-a-better-understanding-of-the-challenge-of-moving-through-the-built-environment-in-a-wheelchair)    
+* [Augmented Schedule](https://primd.itch.io/biff-virtual-trailer)    
+* [Blind Little Girl](https://primd.itch.io/blindlittlegirl)    
+* [Wolfenstein 3D VR](https://primd.itch.io/wolfenstein-3d-vr)  
+* [Blourak Destiny](https://primd.itch.io/blourak-destiny)   
+* [Jedi Training Simulator](https://primd.itch.io/jedi-training-simulator)  
+* [Demonicide](https://primd.itch.io/demonic)  
+* [Doudou Rumble](https://primd.itch.io/doudou-rumble)  
+* [Mr and Mrs Flasher](https://primd.itch.io/mr-and-mrs-flasher)  
+* [Shhh...](https://primd.itch.io/shhh-creeper-simulator)  
+* [The Lost Beer](https://primd.itch.io/the-lost-beer)  
+* [Limonade](https://primd.itch.io/limonade)  
+* [JCVD](https://primd.itch.io/jcvd-)  
 
-* : 
-* :
-* : 
-* : 
-* : 
-* : 
-* : https://primd.itch.io/jedi-training-simulator
-* Demonicide: https://primd.itch.io/demonic
-* Doudou Rumble: https://primd.itch.io/doudou-rumble
-* Mr and Mrs Flasher: https://primd.itch.io/mr-and-mrs-flasher
-* Shhh.... : https://primd.itch.io/shhh-creeper-simulator
-* The Lost Beer: https://primd.itch.io/the-lost-beer
-* Limondate: https://primd.itch.io/limonade
-* JCVD: https://primd.itch.io/jcvd-
 
 
