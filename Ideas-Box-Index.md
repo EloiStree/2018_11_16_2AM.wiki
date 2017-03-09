@@ -11,3 +11,8 @@
 ### Less that 1 Week  
 * App: [Can we use head as a mouse to with coding time ?](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index/Mouse-Head)
 * App: VR Application to learn about typing skills (Alpha Store Game)
+
+
+### Would need owner partner ship
+* Game: Water/Air Jetpack Simulator by ZR® ([Video](http://zapata-racing.com/flyboardair-en/))
+* Game: CAT VR Store for Caterpillar
