@@ -1,6 +1,6 @@
 # Hack A Car
 Give the possibility to event organizers to propose a carpooling page.
-People would have a two click access to find or propose a car for the event.
+People would have a two clicks access to find or propose a car for the event.
 A merge between: EventBrite, Meet-up & BlaBlaCar
 
 **Example:**  
