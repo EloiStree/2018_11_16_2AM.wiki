@@ -1,4 +1,3 @@
-# Suggestions Box Index
 Without the sacrifice of a team during at least 6 months to 3 years.  
 A good idea worst nothing... But just in case the idea is a gold mine.
 I write it here to try it later or let's someone else implement it.
