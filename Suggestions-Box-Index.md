@@ -4,4 +4,7 @@ A good idea worst nothing... But just in case the idea is a gold mine.
 I write it here to try it or let's someone else implement it.
 
 ## Ideas
-- [Hack-A-Car](https://github.com/JamsCenter/2AM/wiki/Suggestion:-Hack-A-Car) by Odile Stree & Eloi Strée
+- [Hack-A-Car](https://github.com/JamsCenter/2AM/wiki/Suggestion:-Hack-A-Car) suggested by Odile Stree & Eloi Strée
+## Tools Need
+- [Dual 360 Viewer](https://github.com/JamsCenter/2AM/wiki/Suggestion:-Dual-360-Viewer) asked by Poolp.io
+- [Focused Sound](https://github.com/JamsCenter/2AM/wiki/Suggestion:-Focused-Sound) asked by [SoulmadeVR](https://www.facebook.com/soulmadeVR/)  & [Poolp.io](https://www.facebook.com/Poolpio/)
