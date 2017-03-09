@@ -13,6 +13,6 @@
 * App: VR Application to learn about typing skills (Alpha Store Game)
 
 
-### Would need owner partner ship
+### Would need owner partnership
 * Game: Water/Air Jetpack Simulator by ZR® ([Video](http://zapata-racing.com/flyboardair-en/))
 * Game: CAT VR Store for Caterpillar
