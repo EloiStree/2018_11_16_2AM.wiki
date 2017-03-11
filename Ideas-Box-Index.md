@@ -12,7 +12,7 @@
 * App: [Can we use head as a mouse to with coding time ?](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index/Mouse-Head)
 * App: VR Application to learn about typing skills (Alpha Store Game)
 ### Less that 2 Week  
-* App: ['#'Recorder] (https://github.com/JamsCenter/2AM/wiki/#-Recorder/)
+* App: [#Recorder] (https://github.com/JamsCenter/2AM/wiki/Hashtag-Recorder/)
 
 
 ### Would need owner partnership
