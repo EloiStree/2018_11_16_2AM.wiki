@@ -9,3 +9,9 @@ I write it here to try it later or let's someone else implement it.
 - [Dual 360 Viewer](https://github.com/JamsCenter/2AM/wiki/Suggestion:-Dual-360-Viewer) asked by [Poolp.io](https://www.facebook.com/Poolpio/)  
 - [Focused Sound](https://github.com/JamsCenter/2AM/wiki/Suggestion:-Focused-Sound) asked by [SoulmadeVR](https://www.facebook.com/soulmadeVR/)  & [Poolp.io](https://www.facebook.com/Poolpio/)  
 - [360 Heat Map](https://github.com/JamsCenter/2AM/wiki/Suggestion:-360-Heat-Map) asked by 'Don't recall' & Strée Eloi
+
+
+
+
+## Project
+- [Bowling AR](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index/Suggestion:-Bowling-AR) Suggested by Corentin & Michael Piron
