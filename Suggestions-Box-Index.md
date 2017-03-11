@@ -14,4 +14,4 @@ I write it here to try it later or let's someone else implement it.
 
 
 ## Project
-- [Bowling AR](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index/Suggestion:-Bowling-AR) Suggested by Corentin & Michael Piron
+- [Bowling AR](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index/Suggestion:-Bowling-AR) suggested by Corentin & Michael Piron
