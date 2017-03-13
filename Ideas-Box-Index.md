@@ -7,7 +7,7 @@
 
 ### Less that 24H  
 * Tool: Full Webcams FTP Recorder   
-* Tool: [Metro Map / GPS Drawing]((https://github.com/JamsCenter/2AM/wiki/Metro-Map-GPS-Drawing)
+* Tool: [Metro Map / GPS Drawing](https://github.com/JamsCenter/2AM/wiki/Metro-Map-GPS-Drawing)
 
 ### Less that 48H  
 * Tool: Codingame functions shrinker
