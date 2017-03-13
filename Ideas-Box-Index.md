@@ -7,7 +7,7 @@
 
 ### Less that 24H  
 * Tool: Full Webcams FTP Recorder   
-
+* Tool: GPS Drawing
 ### Less that 48H  
 * Tool: Codingame functions shrinker
 
@@ -17,7 +17,7 @@
 
 ### Less that 2 Week  
 * App: [#Recorder] (https://github.com/JamsCenter/2AM/wiki/Hashtag-Recorder/)
-
+* Service: [Constat.io](https:https://github.com/JamsCenter/2AM/wiki/Constat-io)
 
 ### Would need owner partnership
 * Game: Water/Air Jetpack Simulator by ZR® ([Video](http://zapata-racing.com/flyboardair-en/))
