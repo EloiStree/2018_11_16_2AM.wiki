@@ -23,4 +23,4 @@
 
 ### Joke Projects
 
-* App:[Generate Image from random thematic images of the web.](https://github.com/JamsCenter/2AM/Wiki/Cats-&-Boobs) 
+* App:[Generate a image from random images of the web](https://github.com/JamsCenter/2AM/wiki/Cats-&-Boobs) 
