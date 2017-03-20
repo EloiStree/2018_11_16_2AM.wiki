@@ -20,5 +20,7 @@ You can found a list of hardware, software, API that I would like to explore.
 This page contain the list of all my online public projects.
 
 ### [Old Projects](https://github.com/JamsCenter/2AM/wiki/Old-Projects-Index) 
-This page contain the code and a description of some raw and old projects.  
+This page contain the code and a description of some raw and old projects.
+
+<a href="https://www.patreon.com/bePatron?u=4756181" data-patreon-widget-type="become-patron-button">Become a Patron!</a><script async src="https://cdn6.patreon.com/becomePatronButton.bundle.js"></script>  
 
