@@ -7,5 +7,5 @@ https://goo.gl/mVXVQI
 
 
 ### Forms
-Result: https://goo.gl/KAFyAI
-Suggestion link: https://goo.gl/forms/8ptJiyXBiSMG5sZA2
+Result: https://goo.gl/KAFyAI  
+Suggestion link: https://goo.gl/forms/8ptJiyXBiSMG5sZA2  
