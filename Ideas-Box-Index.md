@@ -20,7 +20,7 @@
 ### Less that 2 Week  
 * App: [#Recorder] (https://github.com/JamsCenter/2AM/wiki/Hashtag-Recorder/)
 * Service: [Constat.io](https:https://github.com/JamsCenter/2AM/wiki/Constat-io)
-* App: [Pitch Box](https://github.com/JamsCenter/2AM/wiki/Pitch-Box/)
+* App: [Speech Box](https://github.com/JamsCenter/2AM/wiki/Speech-Box/)
 
 ### Would need owner partnership
 * Game: Water/Air Jetpack Simulator by ZR® ([Video](http://zapata-racing.com/flyboardair-en/))
