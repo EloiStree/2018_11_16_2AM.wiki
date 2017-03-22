@@ -1,7 +1,8 @@
 # Useful links
 Icons library: http://www.flaticon.com/   
 Share your code: http://pastebin.com/  
-Video editor: https://www.shotcut.org/download/
+Video editor: https://www.shotcut.org/
+
 
 # Quick Home Made
 [9GAG FONT](https://github.com/JamsCenter/2AM/wiki/9GAG-Font)   
