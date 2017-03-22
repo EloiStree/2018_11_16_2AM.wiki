@@ -11,6 +11,6 @@ Want to vote for next one ?
  
 ## In mind   
 - 9GAG Tools    
-- Pitch Box    
+- Speech Box    
 - AR Metro    
 - 360 Heatmap  
