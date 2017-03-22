@@ -1,5 +1,5 @@
 # Useful links
-Icon library: http://www.flaticon.com/   
+Icons library: http://www.flaticon.com/   
 Share your code: http://pastebin.com/  
 
 # Quick Home Made
