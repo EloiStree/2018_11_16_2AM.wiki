@@ -17,6 +17,7 @@
 * App: VR Application to learn about typing skills (Alpha Store Game)
 * Game: [Fishing Duck VR](https://github.com/JamsCenter/2AM/wiki/Fishing-Duck/)
 * Twitch App: [We Translate](https://github.com/JamsCenter/2AM/wiki/We-Translate)
+* App: [Business Canvas For Noobs] (https://github.com/Jamscenter/Busines-Canvas-For-Noobs/)
 
 ### Less that 2 Week  
 * App: [#Recorder] (https://github.com/JamsCenter/2AM/wiki/Hashtag-Recorder/)
