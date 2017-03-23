@@ -3,6 +3,9 @@ Clean Code
 - https://www.youtube.com/watch?v=HZJxjlvBbVA  
 - https://www.youtube.com/watch?v=5koPpYVa020  
 
+C#
+- Best Practice: https://www.youtube.com/watch?v=-9b8NRqjUFM
+
 How to developed optimized Gear VR App  
 https://unity3d.com/fr/learn/tutorials/topics/virtual-reality/optimisation-vr-unity
 
