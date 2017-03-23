@@ -13,7 +13,7 @@
 * Tool: Codingame functions shrinker
 
 ### Less that 1 Week  
-* App: [Can we use head as a mouse to with coding time ?](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index/Mouse-Head)
+* App: [Can we use head as a mouse ?](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index/Mouse-Head)  
 * App: VR Application to learn about typing skills (Alpha Store Game)
 * Game: [Fishing Duck VR](https://github.com/JamsCenter/2AM/wiki/Fishing-Duck/)
 * Twitch App: [We Translate](https://github.com/JamsCenter/2AM/wiki/We-Translate)
