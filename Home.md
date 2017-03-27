@@ -24,4 +24,7 @@ This page contain the list of all my online public projects.
 ### [Old Projects](https://github.com/JamsCenter/2AM/wiki/Old-Projects-Index) 
 This page contain the code and a description of some raw and old projects.
 
+### [Fun Fact](https://github.com/JamsCenter/2AM/wiki/Fun-Fact-Index) 
+All is in the title
+
 
