@@ -23,7 +23,7 @@
 * App: [#Recorder] (https://github.com/JamsCenter/2AM/wiki/Hashtag-Recorder/)
 * Service: [Constat.io](https:https://github.com/JamsCenter/2AM/wiki/Constat-io)
 * App: [Speech Box](https://github.com/JamsCenter/2AM/wiki/Speech-Box/)
-
+* Hardware: [Additional Gyroscop](https://github.com/JamsCenter/2AM/wiki/Additional-Gyroscop/)
 
 
 ### Joke Projects  
