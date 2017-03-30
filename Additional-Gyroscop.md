@@ -6,7 +6,7 @@ To help user without it to be able to use VR without buying a new phone.
 2. Linked to [CHIP](https://getchip.com/pages/chip) (9$).    
 3. The CHIP is linked with Bluetooth to an app on the phone.  
 4. When the use the Gyro information to overwrite the Android one.  
-4bis. The application hack the Gyro source at the launch of the application.  
+4. (bis) The application hack the Gyro source at the launch of the application.  
 5. Print a box to hook to the phone  
 
 Result:
