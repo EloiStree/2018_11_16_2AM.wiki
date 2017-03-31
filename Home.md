@@ -7,7 +7,7 @@ This section is design to organize my projects and my research on the incoming s
 
 ## Last
  #1 [MeetWith: Girleek & LittleBits](https://www.youtube.com/watch?v=QYCJcKgF0b0)  
- #1 [Monday meeting: First Try ;)](https://www.youtube.com/watch?v=QYCJcKgF0b0)
+ #1 [2AM Monday report: Hello World ;)](https://www.facebook.com/JamsCenter/videos/673603329491538/)
 
 ## Index
 ### [Ideas Box](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index)
