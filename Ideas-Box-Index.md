@@ -11,6 +11,7 @@
 
 ### Less that 48H  
 * Tool: Codingame functions shrinker
+* Tool: [FTP CAM](https://github.com/JamsCenter/2AM/wiki/FTP-CAM)
 
 ### Less that 1 Week  
 * App: [Can we use head as a mouse ?](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index/Mouse-Head)  
