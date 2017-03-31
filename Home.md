@@ -2,7 +2,7 @@
 This section is design to organize my projects and my research on the incoming subjects.  
 
 ## Current project
- #1 [How to do: reactions video](https://github.com/JamsCenter/2017_03_24_HowTo_DoReactionVideo)
+ #1 [How to do: Reactions Video](https://github.com/JamsCenter/2017_03_24_HowTo_DoReactionVideo)
 
 
 ## Last Project
