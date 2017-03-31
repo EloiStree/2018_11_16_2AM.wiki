@@ -6,7 +6,7 @@ This section is design to organize my projects and my research on the incoming s
 
 
 ## Last Project
- #1 [MeetWith: Girleek](https://www.youtube.com/watch?v=QYCJcKgF0b0)  
+ #1 [MeetWith: Girleek & LittleBits](https://www.youtube.com/watch?v=QYCJcKgF0b0)  
 
 ## Index
 ### [Ideas Box](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index)
