@@ -7,4 +7,4 @@ http://fb.jams.center/  --  http://twitter.jams.center/
 Or by looking around on:    
 [Hackathon.io] http://hackathon.io/  
 [JamToday] http://www.jamtoday.eu/game-jams/    
-[https://itch.io/jams] Itch.io Jam    
+[Itch.io Jams] https://itch.io/jams    
