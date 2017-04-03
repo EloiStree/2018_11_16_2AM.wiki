@@ -8,6 +8,7 @@
 * [Old Projects](https://github.com/JamsCenter/2AM/wiki/Old-Projects-Index)
 ## Jams   
 * [Jams Info](https://github.com/JamsCenter/2AM/wiki/Jams-Info-Index)
+* [Jams Agenda](https://github.com/JamsCenter/2AM/wiki/Jams-Agenda-Index)
   
 ## Utility    
 * [Utility](https://github.com/JamsCenter/2AM/wiki/Utility-Index)
