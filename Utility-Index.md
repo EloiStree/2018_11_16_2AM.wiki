@@ -10,4 +10,5 @@ Effect editor: https://hitfilm.com/express
 [CODINGAME TOOLS](https://github.com/JamsCenter/2AM/wiki/Codingame-Tools)  
 
 
-# [Talend Open Source] (https://fr.talend.com/)
+# Meet at Hackathon
+[Talend Open Source](https://fr.talend.com/)
