@@ -5,6 +5,8 @@
 * [Monday reviews](https://github.com/JamsCenter/2AM/wiki/Monday-Reviews-Index)
 
 ## Project
+
+* [Games & Apps](https://github.com/JamsCenter/2AM/wiki/Games-Apps-Index)
 * [Projects Archive](https://github.com/JamsCenter/2AM/wiki/Projects-Archive-Index)
 * [Old Projects](https://github.com/JamsCenter/2AM/wiki/Old-Projects-Index)
 ## Jams   
