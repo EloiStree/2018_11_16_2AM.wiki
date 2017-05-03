@@ -28,4 +28,4 @@ _By investing on this project, you are helping everyone around it._
 
 # Divers Donation
 
-[![Hasan Ali Almaci ](https://github.com/JamsCenter/2AM/blob/master/Assets/2D/WebRef/Donators/HasanAliAlmaci.jpg?raw=true)](https://www.linkedin.com/in/davidcollignon/)
+[![Hasan Ali Almaci ](https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/4/000/17d/01a/2311bff.jpg)](https://www.linkedin.com/in/halmaci/)
