@@ -1,8 +1,8 @@
 # Supporter
 ![Beerware Support Image](https://s3-us-west-1.amazonaws.com/patreon-reward-images/1402520.jpeg)     
 _Contribution to, Videos, codes & applications, All my projects (Open Source), Hackathons reviews, Knowledge sharing, Gear acquisition, Tutorials, Monday Meet-up_     
-
-David Collignon
+### Thanks to
+[David Collignon](https://www.linkedin.com/in/davidcollignon/)
 
 # Partener
 
@@ -12,7 +12,9 @@ David Collignon
 _Please consider a win-win donation if:_     
 _- my work saves you a lot of time_     
 _- my work commercially help you_     
-  
+
+### Thanks to
+ None yet ;)
 
 
 ## Clever investment
@@ -20,7 +22,8 @@ _- my work commercially help you_
 _2 A.M. is about code, innovation,  game, hardware, coworking, employment, skills learning, software exploration, citizens help, research..._     
 _By investing on this project, you are helping everyone around it._     
  
-
+### Thanks to
+ None yet ;)
 
 
 # Divers Donation
