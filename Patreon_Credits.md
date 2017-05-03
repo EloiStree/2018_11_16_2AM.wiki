@@ -1,13 +1,6 @@
 # Supporter
 ![Beerware Support Image](https://s3-us-west-1.amazonaws.com/patreon-reward-images/1402520.jpeg)     
-_Contribution to_     
-_- Videos, codes & applications_     
-_- All my projects (Open Source)_     
-_- Hackathons reviews  _     
-_- Knowledge sharing _          
-_- Gear acquisition_     
-_- Tutorials_     
-_- Monday Meet-up_     
+_Contribution to, Videos, codes & applications, All my projects (Open Source), Hackathons reviews, Knowledge sharing, Gear acquisition, Tutorials, Monday Meet-up_     
 
 David Collignon
 
