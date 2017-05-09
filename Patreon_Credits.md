@@ -2,7 +2,7 @@
 ![Beerware Support Image](https://s3-us-west-1.amazonaws.com/patreon-reward-images/1402520.jpeg)     
 _**Contribution to:** Videos, codes & applications, All my projects (Open Source), Hackathons reviews, Knowledge sharing, Gear acquisition, Tutorials, Monday Meet-up_     
 ### Thanks to
-[![David Collignon](https://github.com/JamsCenter/2AM/blob/master/Assets/2D/WebRef/Donators/DavidCollignon.jpg?raw=true {width=128px height=128px})](https://www.linkedin.com/in/davidcollignon/) 
+`<a href="https://www.linkedin.com/in/davidcollignon/"><img src="https://github.com/JamsCenter/2AM/blob/master/Assets/2D/WebRef/Donators/DavidCollignon.jpg?raw=true" alt="David Collignon" width="128" height="128"/></a>`
 
 # Partener
 
