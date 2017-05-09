@@ -14,8 +14,8 @@ _- my work saves you a lot of time_
 _- my work commercially help you_     
 
 ### Thanks to
-[![Ely Weichsel](https://github.com/JamsCenter/2AM/blob/master/Assets/2D/WebRef/Donators/ElyWeichsel.jpg?raw=true)](https://www.linkedin.com/in/ely-weichsel-462940120/) 
-[]()
+<a href="https://www.linkedin.com/in/ely-weichsel-462940120/"><img src="https://github.com/JamsCenter/2AM/blob/master/Assets/2D/WebRef/Donators/ElyWeichsel.jpg?raw=true" alt="Ely Weichsel" width="128" height="128"/></a>
+
 
 ## Clever investment
 ![Sponsor Image](https://s3-us-west-1.amazonaws.com/patreon-reward-images/1471141.jpeg)    
