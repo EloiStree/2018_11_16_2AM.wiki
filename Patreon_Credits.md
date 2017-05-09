@@ -27,5 +27,4 @@ _By investing on this project, you are helping everyone around it._
 
 
 # Divers Donation
-
-[![Hasan Ali Almaci ](https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/4/000/17d/01a/2311bff.jpg)](https://www.linkedin.com/in/halmaci/)
+<a href="https://www.linkedin.com/in/halmaci/"><img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/4/000/17d/01a/2311bff.jpg" alt="Hasan Ali Almaci" width="128" height="128"/></a>
