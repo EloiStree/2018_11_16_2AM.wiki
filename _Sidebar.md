@@ -1,7 +1,4 @@
 # Index
-* [Ideas Box](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index)
-* [Suggestions Box](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index)
-* [Research wish list](https://github.com/JamsCenter/2AM/wiki/Research-Wish-List-Index)
 
 ## Project
 
@@ -15,3 +12,7 @@
 * [Utility](https://github.com/JamsCenter/2AM/wiki/Utility-Index)
 * [API & Dev Tools](https://github.com/JamsCenter/2AM/wiki/Developer-Index)  
 
+## Idea
+* [Ideas Box](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index)
+* [Suggestions Box](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index)
+* [Research wish list](https://github.com/JamsCenter/2AM/wiki/Research-Wish-List-Index)
