@@ -1,13 +1,14 @@
+
 Hello to you visitor ;)    
 _Bonjour à vous visiteur_   
-
+ 
 
 # Do I have a Gyroscope ?
 If you are in this page,   
 it means that you need to know if you phone is ready for virtual reality.  
 Well let's see together 👍 .     
     
-**What do you need ?**  
+**What do you need ?**   
 - A phone with a screen size of 5-6" ([Info](http://vrmaster.co/vr-for-all-phone-sizes/))
 - A Gyroscope 
 - A cardboard  ([Buy it here](http://www.imcardboard.com/) or [Homido Mini](http://www.homido.com/fr/shop/produits/homido-mini)for my favorite one )
@@ -27,7 +28,10 @@ WIP If you have a Iphone 6 or later. Yes you have one.
 3. If you see "Gyroscope" in white with a play button,    
  congratulation your phone can support virtual reality :)    
 
-
+  
+   
+   
+    
 # Ai-je un gyroscope ?
 Si vous êtes sur cette page,   
 Cela veut dire que vous avez besoin de savoir  
