@@ -46,19 +46,3 @@ You can also access to the resume history of all the projects & hackathons here:
 ## Background WIP
 * Augmented Metro
 * AR Mug
-
-## Video  
-
-### PetchaKucha 20 x 20  
-* What did I learn about 360 ?   
-
-### Lessons  
-* You first VR Application ?   
-* What is VR ?  
-
-### Sponsoring  
-* Brotaru 
-* VR Meetup  
-* Hackathons of Belgium  
-* Brussels VR Team  
-
