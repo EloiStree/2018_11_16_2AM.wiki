@@ -2,7 +2,6 @@
 * [Ideas Box](https://github.com/JamsCenter/2AM/wiki/Ideas-Box-Index)
 * [Suggestions Box](https://github.com/JamsCenter/2AM/wiki/Suggestions-Box-Index)
 * [Research wish list](https://github.com/JamsCenter/2AM/wiki/Research-Wish-List-Index)
-* [Monday reviews](https://github.com/JamsCenter/2AM/wiki/Monday-Reviews-Index)
 
 ## Project
 
