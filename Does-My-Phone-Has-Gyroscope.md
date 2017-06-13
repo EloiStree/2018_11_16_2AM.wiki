@@ -45,20 +45,21 @@ Bien ! Voyons ça ensemble. 👍 .
 - Un gyroscope   
 
 ## Un quoi ? Un gryroscope ?
-Le gyroscope est un composant présent sur 2/5 des téléphone.
+Le gyroscope est un composant présent sur 2/5 des téléphones.
 Il permet de savoir la direction de votre téléphone avec précision.
 À ne pas confondre avec un accéléromètre qui permet de savoir l'inclinaison du téléphone et son accélération.
-À ne pas confondre avec le compas qui donne des informations peut précise sur la direction des pôles
+À ne pas confondre avec le compas qui donne des informations imprécise sur la direction des pôles.
 
 ###  Est ce que mon téléphone en a un ?
 #### Pour les iPhone
 Si vous avez un iPhone 6 ou plus récent. Oui vous devriez en avoir un.
 #### Pour les Android
-1. Allez sur le Android Store et télécharger [Elixir2](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=fr)    
-(Cette outil permet de tout savoir sur votre téléphone rapidement et facilement)      
-2. Lancer l'application Elixir et aller dans  "Menu > Sensors"   
-3. Si le bouton "Gryrsocope" est présent et le texte d'un couleur blanche,    
- félicitation votre téléphone possède la capacité de faire de la réalité virtuelle :)    
+1. Allez Android Store et téléchargez [Elixir2](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=fr)    
+(Cette outil vous permet de tout savoir sur votre téléphone rapidement et facilement)      
+2. Lancez l'application Elixir et allez dans  "Menu > Sensors"   
+3. Si le bouton "Gryrsocope" est présent et le texte d'une couleur blanche,      
+ votre téléphone possède la capacité de faire de la réalité virtuelle :).   
+Félicitation 👍     
 
 
 
