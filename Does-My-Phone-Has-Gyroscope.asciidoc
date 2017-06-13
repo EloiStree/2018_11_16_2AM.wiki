@@ -1,6 +1,6 @@
 Hello to you visitor ;)    
-_Bonjour à vous visiteur._   
-_C'est ici pour la version francaise._   
+_Bonjour à vous visiteur_   
+
 
 # Do I have a Gyroscope ?
 If you are in this page,   
