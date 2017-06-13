@@ -48,7 +48,7 @@ Bien ! Voyons ça ensemble. 👍 .
 Le gyroscope est un composant présent sur 2/5 des téléphones.
 Il permet de savoir la direction de votre téléphone avec précision.
 À ne pas confondre avec un accéléromètre qui permet de savoir l'inclinaison du téléphone et son accélération.
-À ne pas confondre avec le compas qui donne des informations imprécise sur la direction des pôles.
+À ne pas confondre avec le compas qui donne des informations imprécises sur la direction des pôles.
 
 ###  Est ce que mon téléphone en a un ?
 #### Pour les iPhone
