@@ -20,7 +20,7 @@ Do not mistake with compass, that only give your the pole direction with lot's o
 
 ###  Does my phone has one ?
 #### For IPhone
-WIP If you have a Iphone 6 or later. Yes you have one.
+If you have a Iphone 6 or later, Yes, you have one.
 #### For Android
 1. Go in Android Store and download [Elixir2](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=fr)    
 (This tool allow you to know all the information on your phone easily)      
