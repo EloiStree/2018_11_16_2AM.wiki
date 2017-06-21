@@ -30,6 +30,7 @@ If you have a Iphone 6 or later, Yes, you have one.
 
   
 -----------------------------------------------------------------------
+-----------------------------------------------------------------------
     
 # Ai-je un gyroscope ?
 Si vous êtes sur cette page,   
