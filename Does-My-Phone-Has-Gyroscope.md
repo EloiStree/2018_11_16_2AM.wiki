@@ -29,8 +29,7 @@ If you have a Iphone 6 or later, Yes, you have one.
  congratulation your phone can support virtual reality :)    
 
   
-   
-   
+-----------------------------------------------------------------------
     
 # Ai-je un gyroscope ?
 Si vous êtes sur cette page,   
