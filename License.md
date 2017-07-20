@@ -1,2 +1,2 @@
 It is a beerware license my friend ;) :    
-http://patreon.com/J2AM/   
+http://patreon.com/2AM/   
