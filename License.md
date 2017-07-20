@@ -3,4 +3,4 @@ http://patreon.com/2AM/
 
 
 
-[](www.jams.center/2AM/Credits.png)
+![](www.jams.center/2AM/Credits.png)
