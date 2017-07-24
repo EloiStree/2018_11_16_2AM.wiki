@@ -1,4 +1,5 @@
 ## Empty Projects
+Link: https://github.com/JamsCenter/2017_07_24_Wiki_EmptyProjects/wiki
 
 If you do like me:
 - 30 quick 2 hours experiments / year
@@ -6,7 +7,7 @@ If you do like me:
 - 1-10 game jams / hackathon / year
 - 2-6 client projects / year
 
-Then you know how painful it is start over the same process:
+Then you know how painful it is start over and over the same process:
 - Create the project
 - Import some black / white texture
 - Have some debuging material
@@ -16,5 +17,3 @@ Then you know how painful it is start over the same process:
 - Create a convention document 
 - ...
 
-Wiki: https://github.com/JamsCenter/2017_07_24_Wiki_EmptyProjects/wiki
-Code : https://github.com/JamsCenter/2017_07_24_Code_EmptyProjects/wiki
