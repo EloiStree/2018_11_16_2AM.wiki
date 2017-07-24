@@ -1,24 +1,30 @@
 ## Work In Progress
 ![](https://betanews.com/wp-content/uploads/2015/04/work-in-progress.jpg)     
-After 3 years throught:
+
+This page is going to be edited in the month coming.
+If you need information on the subject feel free to contact me:
+jams.center@gmail.com - http://facebook.com/streeeloi
+
+
+### Explanation
+
+After 3 years through:
 - Game Jam  & Hackathon
-- Intership
-- Expérimentations
+- Inter-ship
+- Experimentation
 - Client Prototyping
-- Learning Unity
 - ...
 
 I have understood that:
 - it is extremely important to write up your research.
-- it is crustal store an archived of your project.
+- it is crustal to store an archived your projects.
 - it is nice to have videos and images archived of all your works.
 - It is fateful to recycle your work and learn from it.
 
 That what I am doing now:
 1. I am archiving my work
 2. Making a centralized access to my work
-3. Recycling my code and projects to generate a toolbox
-
+3. Recycling my source codes and projects to generate a toolbox
 
 
 
