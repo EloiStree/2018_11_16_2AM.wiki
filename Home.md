@@ -4,7 +4,7 @@
 By being a Patreon of 2 AM, you will received a Dropbox access to all my projects.
 http://patreon.com/2AM 
 
-## Prjects
+## Projects
 
 - [2012_02_12_Nuage](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):  Java project to generate cloud words 
 - [2013_01_01_BlackMantis](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):  Custom version of the bug tracker Mantis       
