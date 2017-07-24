@@ -1,7 +1,7 @@
 # Index
 ## Current
 ### Projects
-- [PatreonUnityAPI](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
+- [Patreon Unity API](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
 - [Up-Way](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
 ### Write Up
 - [Hello VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/)
