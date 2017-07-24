@@ -4,19 +4,11 @@
 By being a Patreon of 2 AM, you will received a Dropbox access to all my projects.
 http://patreon.com/2AM 
 
-## Working on
+## Prjects
 
- ### Currenlty
-- [2017_07_13_PatreonUnityAPI](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create Patreon API for Unity3D      
-
-### Less then 6 months
-- [2017_05_12_UpWay](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create digital tools to help mobility in the subway      
-
-## Previous 
-
-- [2012_02_12_Nuage](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):  Java project to generate cloud words     
+- [2012_02_12_Nuage](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):  Java project to generate cloud words 
 - [2013_01_01_BlackMantis](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):  Custom version of the bug tracker Mantis       
-- [2013_08_02_ChoGath](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):  A Oculus DK1 game make in Java FX :)       
+- [2013_08_02_ChoGath](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):  A Oculus DK1 game make in Java FX :)        
 - [2013_10_24_DoudouRumble](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
 - [2014_00_00_FederationBattle](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
 - [2014_01_07_FruitNinjaKinect_Proto](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
@@ -88,7 +80,9 @@ http://patreon.com/2AM
 - [2017_06_03_WifiSniffer](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
 - [2017_06_10_HelloNFC](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
 - [2017_06_16_TangoResearches](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):            
- 
+- [2017_05_12_UpWay](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create digital tools to help mobility in the subway      
+- [2017_07_13_PatreonUnityAPI](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create Patreon API for Unity3D      
+
 
 
 [Projects Archive](https://github.com/JamsCenter/2AM/wiki/Projects-Archive-Index)    
