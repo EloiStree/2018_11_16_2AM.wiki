@@ -10,7 +10,7 @@
 ### 2 A.M. Links
 - [Patreon](https://goo.gl/Pdpmvh) 
 - [Wiki Research](https://goo.gl/0SHZAb) 
-- [Project Sources](http://www.jams.center/patreonaccess/) 
+- [Code Source](http://www.jams.center/patreonaccess/) 
 - [Jams & Hacks List](http://www.jams.center/jamsAndHacks/) 
 - [Projects & Research List](http://www.jams.center/projectsandresearches/) 
 - [License & Credits](https://github.com/JamsCenter/2AM/wiki/License)
