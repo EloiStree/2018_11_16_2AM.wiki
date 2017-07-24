@@ -1,5 +1,5 @@
 ## Work In Progress
-![](https://betanews.com/wp-content/uploads/2015/04/work-in-progress.jpg)
+![](https://betanews.com/wp-content/uploads/2015/04/work-in-progress.jpg)     
 After 3 years of experimentation throught:
 - Game Jam  & Hackathon
 - Intership
