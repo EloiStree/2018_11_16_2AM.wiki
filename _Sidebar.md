@@ -1,11 +1,11 @@
 # Index
 ## Current
 ### Projects
-- [2017_07_13_PatreonUnityAPI](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
-- [2017_05_12_UpWay](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create digital tools to help mobility in the subway    
+- [PatreonUnityAPI](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
+- [UpWay](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create digital tools to help mobility in the subway    
 ### Write Up
-- [Hello VR] 
-- ]
+- [Hello VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/)
+- [Patreon API](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)
 
 ### 2 A.M. Links
 - [Patreon](https://goo.gl/Pdpmvh)  Contribute to my researches
