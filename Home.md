@@ -90,7 +90,7 @@ http://patreon.com/2AM
 
 
 
-## Small Write up
+## Write up
 ### Official  (#0000)
 - [M-#0001](https://github.com/JamsCenter/2AM/wiki/M%230001): 
 ### Workshop (#1000) 
