@@ -1,1 +1,0 @@
-Facebook Developpers ( [Manual](https://developers.facebook.com/docs/) | [Youtube](https://www.youtube.com/channel/UCP_lo1MFyx5IXDeD9s_6nUw) )
