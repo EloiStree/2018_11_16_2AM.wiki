@@ -92,7 +92,7 @@ http://patreon.com/2AM
 
 ## Write up
 ### Official  (#0000)
-- [M-#0001](https://github.com/JamsCenter/2AM/wiki/M%230001): 
+- [M-#0001](https://github.com/JamsCenter/2AM/wiki/M%230001): Access OSig File for Gear VR
 ### Workshop (#1000) 
 - [M-#1001](https://github.com/JamsCenter/2AM/wiki/M%231001): 
 ### Just for fun (#9000)
