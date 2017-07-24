@@ -1,3 +1,0 @@
-- Flic: https://www.indiegogo.com/projects/flic-hub-simplify-home-control-with-smart-buttons?gclid=CjwKEAjw-LLKBRCdhqmwtYmX93kSJAAORDM62Oop6i7YXG1_mPlXErBtQt-1FdXegcHw6kZN4G5D4hoCCtPw_wcB#/
-- Amazon: https://www.amazon.com/Dash-Buttons/b?ie=UTF8&node=10667898011
-- GoButton: https://www.kickstarter.com/projects/805606890/gobutton-simple-wi-fi-connected-smart-button-for-e?ref=category
