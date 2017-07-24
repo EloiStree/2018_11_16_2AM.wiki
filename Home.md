@@ -87,8 +87,7 @@ http://patreon.com/2AM
 - [2017_05_05_Upway](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
 - [2017_06_03_WifiSniffer](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
 - [2017_06_10_HelloNFC](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
-- [2017_06_16_TangoResearches](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
-- [2017_07_04_CaptainSousPresssion](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):      
+- [2017_06_16_TangoResearches](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):            
  
 
 
