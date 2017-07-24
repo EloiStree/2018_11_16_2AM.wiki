@@ -7,10 +7,10 @@ http://patreon.com/2AM
 ## Working on
 
  ### Currenlty
-- [2017_07_13_PatreonUnityAPI](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
+- [2017_07_13_PatreonUnityAPI](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create Patreon API for Unity3D      
 
 ### Less then 6 months
-- [2017_05_12_UpWay](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress):       
+- [2017_05_12_UpWay](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress): Create digital tools to help mobility in the subway      
 
 ## Previous 
 
