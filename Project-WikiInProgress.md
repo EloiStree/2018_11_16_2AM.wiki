@@ -1,9 +1,9 @@
 ## Work In Progress
 ![](https://betanews.com/wp-content/uploads/2015/04/work-in-progress.jpg)     
 
-This page is going to be edited in the month coming.
-If you need information on the subject feel free to contact me:
-jams.center@gmail.com - http://facebook.com/streeeloi
+This page is going to be edited in the month coming.       
+If you need information on the subject feel free to contact me:      
+jams.center@gmail.com - http://facebook.com/streeeloi     
 
 
 ### Explanation
