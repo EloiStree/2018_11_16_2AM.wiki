@@ -2,8 +2,8 @@ The quick access page is a dynamique part of the git that give quick access for 
 
 ##Ludum Dare 39
 - https://ldjam.com/
-- LD Discord: 
-
+- LD Discord:  https://discordapp.com/invite/0vg52oQolOvVQ91x
+- Theme vote: https://ldjam.com/events/ludum-dare/39
 
 
 
