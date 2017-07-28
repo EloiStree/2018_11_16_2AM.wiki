@@ -1,3 +1,16 @@
+The quick access page is a dynamique part of the git that give quick access for the current workshop, stream or jam ;).
+
+##Ludum Dare 39
+- https://ldjam.com/
+- LD Discord: 
+
+
+
+
+
+
+
+  
 ## Android App
 ### 
 - Elixir: https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=en
