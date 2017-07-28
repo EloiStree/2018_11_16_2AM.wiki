@@ -1,9 +1,30 @@
 The quick access page is a dynamique part of the git that give quick access for the current workshop, stream or jam ;).
 
-##Ludum Dare 39
+## Ludum Dare 39
 - https://ldjam.com/
 - LD Discord:  https://discordapp.com/invite/0vg52oQolOvVQ91x
 - Theme vote: https://ldjam.com/events/ludum-dare/39
+### Theme
+Signal lost    
+Parallel worlds    
+Moving fortress     
+Running out of power     
+You are alone      
+Start with nothing      
+Machines     
+Running out of space    
+On / Off      
+Connections    
+Protect it     
+You are not the main character    
+1 vs 100    
+It spreads     
+Different perspective     
+1 HP   
+
+## My Project
+- https://github.com/JamsCenter/2017_07_29_Wiki_LD39
+- https://github.com/JamsCenter/2017_07_29_Code_LD39 (Only Patreon access)
 
 
 
