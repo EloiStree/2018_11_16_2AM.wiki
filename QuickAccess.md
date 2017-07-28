@@ -1,5 +1,12 @@
 The quick access page is a dynamique part of the git that give quick access for the current workshop, stream or jam ;).
 
+## My Project
+- https://github.com/JamsCenter/2017_07_29_Wiki_LD39
+- https://github.com/JamsCenter/2017_07_29_Code_LD39 (Only 4 Patreon)
+### Patreon
+- http://patreon.com/2AM/
+
+
 ## Ludum Dare 39
 - https://ldjam.com/
 - LD Discord:  https://discordapp.com/invite/0vg52oQolOvVQ91x
@@ -21,12 +28,6 @@ You are not the main character
 It spreads     
 Different perspective     
 1 HP   
-
-## My Project
-- https://github.com/JamsCenter/2017_07_29_Wiki_LD39
-- https://github.com/JamsCenter/2017_07_29_Code_LD39 (Only Patreon access)
-
-
 
 
 
