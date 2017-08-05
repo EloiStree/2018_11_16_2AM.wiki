@@ -4,16 +4,11 @@
 By being a Patreon of 2 AM, you will received a Dropbox access to all my projects.
 http://patreon.com/2AM 
 
-https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress
-
-## Projects
- 
-Incoming
-
 
 
 [Projects Archive](https://github.com/JamsCenter/2AM/wiki/Projects-Archive-Index)    
 [Old Projects](https://github.com/JamsCenter/2AM/wiki/Old-Projects-Index)      
+[Work in progress](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
 
 
 
