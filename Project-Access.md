@@ -19,6 +19,6 @@ Once I received the subscription mail, I will add your to the Dropbox.
 PS: In the future. I am going to auto-connect the Patreons list to the Dropbox permission.     
  
 ## Any problems 
-Feel free to contact me:
+Feel free to contact me:      
 jams.center@gmail.com - https://www.facebook.com/streeeloi      
 Or to report it here: [Issues](https://github.com/JamsCenter/2AM/issues)    
