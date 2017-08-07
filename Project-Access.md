@@ -1,6 +1,6 @@
 # WIP
 My philosophy is simple:      
-Pay what you want monthly, get everything I create.    
+  Donate what you want Access to all I can give !  
 
 Don't spend your money if you need it ^^    
 But 1$ is the minimum participation to access my works.
