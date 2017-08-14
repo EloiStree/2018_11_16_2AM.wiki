@@ -3,7 +3,8 @@
 
 
 # Module Access
-You can find in the following link, all the modules about: workshop, experiment, official write-up...
+You can find in the following link, all the modules about:     
+workshop, experiment, official write-up...     
 _[Access 2 A.M. modules index](https://docs.google.com/spreadsheets/d/1i9dgsHQcxzIwCY9vQprOJRcqICNCLtRerT28ggzC1H4/edit?usp=sharing)_
 
 # Projects Access
