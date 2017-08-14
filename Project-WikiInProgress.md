@@ -31,8 +31,9 @@ That what I am doing now:
 
 But it takes so much time !      
 That the reason that you are on this page.    
-If you need the contend of it.      
-Feel free to let me know about it.     
+If you need the content of it.      
+Feel free to let me know about it.   
+        
 I will answer as soon as I can.    
 http://www.jams.center/#contact/
 
