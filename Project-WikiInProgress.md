@@ -29,6 +29,11 @@ That what I am doing now:
 
 ![](http://static1.gamespot.com/uploads/ignore_jpg_scale_medium/92/929129/2808128-7850581906-7837b.jpg)
 
-
+But it takes so much time !      
+That the reason that you are on this page.    
+If you need the contend of it.      
+Feel free to let me know about it.     
+I will answer as soon as I can.    
+http://www.jams.center/#contact/
 
 
