@@ -3,6 +3,7 @@
 ### Projects
 - [Patreon Unity API](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
 - [Up-Way](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
+- [Painting Jam](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
 ### Write Up
 - [Hello VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/)
 - [Patreon API](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)
