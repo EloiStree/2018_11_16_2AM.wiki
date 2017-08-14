@@ -4,6 +4,7 @@
 ### Official  (#0000)
 - [M-#0001](https://github.com/JamsCenter/2AM/wiki/M%230001): Access OSig File for Gear VR
 - [M-#0002](https://github.com/JamsCenter/2AM/wiki/M%230002): Record Gear VR Screen
+- [M-#0003](https://github.com/JamsCenter/2AM/wiki/M%230003): Code Tips & Tricks
 ### Workshop (#1000) 
 - [M-#1001](https://github.com/JamsCenter/2AM/wiki/M%231001): 
 ### Just for fun (#9000)
