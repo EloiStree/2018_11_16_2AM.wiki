@@ -11,3 +11,7 @@
 - https://www.assetstore.unity3d.com/
 - https://free3d.com/
 - https://3dwarehouse.sketchup.com/
+
+### Coding tools
+- WinMerge: http://winmerge.org/
+- Source Tree: https://www.sourcetreeapp.com/
