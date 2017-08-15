@@ -1,0 +1,11 @@
+
+
+## Ne pas perdre de temps
+- Créer vos outils pour ne pas perde de temps à la compilation
+- Créer des cubes et des ronds ! N'attendez pas les assets d'un artiste ou d'un autre programmeur
+- Si un autre développeur doit ouvrir votre script, vous pouvez le jeter     
+- Réduire un maximum les références entre les scripts.
+!]
+- Apprenez maîtriser les bases de Git
+- Savoir créer vos outils
+- Savoir utiliser les outils de débogage 
