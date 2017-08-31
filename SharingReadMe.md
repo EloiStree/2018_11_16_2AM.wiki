@@ -17,6 +17,10 @@ The only restriction I ask:
 - If you break it... you know the following.
 - If you bring it with you away, send me a notification and an assurance proof.   
 
+### If you have time
+Could you please feel this form to notify me when you borrow me an equipment:   
+https://goo.gl/forms/VbgQVim4h5r3Bpay2
+
 ## Patreon / 2 A.M.
 Patreon is a crowdfunding system to help passionate people to live from what they love.
 My concept is simple. If each people I helped give 1€ per month in return.
