@@ -22,7 +22,7 @@ Patreon is a crowdfunding system to help passionate people to live from what the
 My concept is simple. If each people I helped give 1€ per month in return.
 I would be able to live from my creation without money interfering on the projects.
 ### Why to 2 A.M.
-Because I am so dedicated at my works and during contest event that I often finished after 2 A.M. ;)    
+Because I am so dedicated at my works that I regularly finished after 2 A.M. ;)    
 Also because Jams.Center is about jams and hackathons when 2 A.M. is about research, gaming and new technologies.      
 
 "Give what you want, access all I can give".    
