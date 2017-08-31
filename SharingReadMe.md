@@ -51,14 +51,10 @@ Nice catch man. You probably win the lottery ticket of the best bugler of the mo
 That happen sometime to me... Sadly.  
 
 I know it is awkward, but could you send it me back ?  
+Know that I have your GPS/Wifi position in my database ^^.
     
-        
-_PS: If you stole my bag..._     
-_You're probably fucked man,_     
-_I generally have a GPS tracker in it ^^._    
-_(Because of my history with stolen equipment)_   
-    
-_See you soon ;)_
+_It would a shame if randomly in time I, or the police, would need to pay you a visit... Wink wink_
+_See you soon ;) Kiss_
 
 ## Contact
 - Strée Eloi
