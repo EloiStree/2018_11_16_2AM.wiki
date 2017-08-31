@@ -9,7 +9,7 @@ All my gear are free to use if you want to:
 - explore a new technologies;
 - use it during workshop;
 - use it during a game jam or a hackathon;
-- use it for open source community reason.    
+- use it for open source community reasons.    
 
 The only restriction I ask:    
 - Take care of the equipment
