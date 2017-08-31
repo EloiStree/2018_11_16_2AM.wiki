@@ -29,13 +29,27 @@ Also because Jams.Center is about jams and hackathons when 2 A.M. is about resea
 http://patreon.com/2AM/      
 Already thanks you.   
 
-## Help me
-If you have any issue with one of my hardware.
+## Issue & Question
+If you have any issue with one of my equipment.
 Check in my e-learning modules if the answer of your question is not there:
 http://jams.center/modules/
 
 And contact me by http://facebook.com/streeeloi if you have any other questions.
 
+
+### Lost equipment
+Often, during contests & workshop around Europe, I forget or lost some of my equipment.
+If you find one of them and finish here by scanning the READ ME stick.
+Would you be pleased to contact me ?  You are awesome. Thank you 🥇 ! 
+
+### Stolen equipment
+Humm... Hum...   (o_O)     
+If you are here because you stole my equipment and you were curious about the sticker...
+Nice catch man. You probably win the lottery ticker of the best bugler of the month.
+That happen sometime to me... Sadly.  
+
+I know it is awkward, but could you send it me back ?
+_PS: If you stole my bag... You're fucked man, because I generally put a GPS tracker in it ^^. See you soon ;)_
 
 ## Contact
 - Strée Eloi
