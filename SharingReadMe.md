@@ -51,7 +51,7 @@ Nice catch man. You probably win the lottery ticket of the best bugler of the mo
 That happen sometime to me... Sadly.  
 
 I know it is awkward, but could you send it me back ?      
-Know that I have your GPS/Wifi position in my database ^^.   
+I mean... now that I have your GPS/Wifi position in my database ^^.     
     
 _It would a shame if randomly in time I, or the police, would need to pay you a visit..._      
 _See you soon ;) Kiss 👍 _     
