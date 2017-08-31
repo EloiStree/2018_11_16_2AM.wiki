@@ -47,7 +47,7 @@ Would you be pleased to contact me and send it me back ?
 ### Stolen equipment
 Humm... Hum...   (o_O)     
 If you are here because you stole my equipment and you were curious about the sticker...
-Nice catch man. You probably win the lottery ticker of the best bugler of the month.
+Nice catch man. You probably win the lottery ticket of the best bugler of the month.
 That happen sometime to me... Sadly.  
 
 I know it is awkward, but could you send it me back ?    
