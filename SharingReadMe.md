@@ -39,8 +39,10 @@ And contact me by http://facebook.com/streeeloi if you have any other questions.
 
 ### Lost equipment
 Often, during contests & workshop around Europe, I forget or lost some of my equipment.
-If you find one of them and finish here by scanning the READ ME stick.
-Would you be pleased to contact me ?  You are awesome. Thank you 🥇 ! 
+If you find one of them and finish here by scanning the READ ME stick:
+You are awesome :o Thank you 🥇 !
+ 
+Would you be pleased to contact me and send it me back ?  
 
 ### Stolen equipment
 Humm... Hum...   (o_O)     
