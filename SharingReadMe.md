@@ -53,12 +53,12 @@ That happen sometime to me... Sadly.
 I know it is awkward, but could you send it me back ?  
     
         
-_PS: If you stole my bag...   
-You're probably fucked man,     
-I generally have a GPS tracker in it ^^.    
-Because of my history with stolen equipment   
+_PS: If you stole my bag..._     
+_You're probably fucked man,_     
+_I generally have a GPS tracker in it ^^._    
+_(Because of my history with stolen equipment)_   
     
-See you soon ;)_
+_See you soon ;)_
 
 ## Contact
 - Strée Eloi
