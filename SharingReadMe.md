@@ -54,7 +54,7 @@ I know it is awkward, but could you send it me back ?
 I mean... now that I have your GPS/Wifi position in my database ^^.     
     
 _It would a shame if randomly in time I, or the police, would need to pay you a visit..._      
-_See you soon ;) Kiss 👍 _     
+_See you soon ;) Kiss 👍_     
 
 ## Contact
 - Strée Eloi
