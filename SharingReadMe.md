@@ -2,7 +2,7 @@ Hello you ;)
 
 
 Apparently, you scanned the "Read Me" sticker from one of my equipment.   
-Nice to see that you take time to access the READ Me section 👍          
+Nice to see that you take time to access the READ ME section 👍          
 I am pleased to meet you.
 
 All my gear are free to use if you want to:     
