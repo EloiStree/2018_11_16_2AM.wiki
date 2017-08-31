@@ -65,7 +65,7 @@ _See you soon ;)_
 - http://jams.center/
 - jams.center@gmail.com
 - http://facebook.com/streeeloi
-- https://www.linkedin.com/in/eloi-str%C3%A9e-03559632/
+- [LinkedIn](https://www.linkedin.com/in/eloi-str%C3%A9e-03559632/)
 
 
 
