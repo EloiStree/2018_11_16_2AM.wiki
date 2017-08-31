@@ -8,7 +8,7 @@ I am pleased to meet you.
 All my gear are free to use if you want to:     
 - explore a new technologies;
 - use it during workshop;
-- use it during or during a game jam or a hackathon;
+- use it during a game jam or a hackathon;
 - use it for open source community reason.    
 
 The only restriction I ask:    
