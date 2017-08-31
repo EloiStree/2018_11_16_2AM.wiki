@@ -48,8 +48,9 @@ If you are here because you stole my equipment and you were curious about the st
 Nice catch man. You probably win the lottery ticker of the best bugler of the month.
 That happen sometime to me... Sadly.  
 
-I know it is awkward, but could you send it me back ?
-_PS: If you stole my bag... You're fucked man, because I generally put a GPS tracker in it ^^. See you soon ;)_
+I know it is awkward, but could you send it me back ?    
+_PS: If you stole my bag... You're fucked man, because I generally put a GPS tracker in it ^^.    
+See you soon ;)_
 
 ## Contact
 - Strée Eloi
