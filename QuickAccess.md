@@ -1,5 +1,5 @@
 ## Current projects
-No workshop happening currently.
+No event happening currently.
 
 
 
