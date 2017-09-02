@@ -11,6 +11,13 @@
 - [Quick Script](https://github.com/JamsCenter/2AM/wiki/QuickScript)
 - [Empty Project](https://github.com/JamsCenter/2AM/wiki/2017_07_24_EmptyProjects)
 
+## Utility    
+* [Utility](https://github.com/JamsCenter/2AM/wiki/Utility-Index)
+* [Quick Access](https://github.com/JamsCenter/2AM/wiki/QuickAccess)
+* [API & Dev Tools](https://github.com/JamsCenter/2AM/wiki/Developer-Index)  
+
+
+
 ## 2 A.M. Links
 - [Video](https://www.youtube.com/channel/UCNF9z7L6bfkodhNWvnY5lsg)
 - [E-Learning Modules](http://Jams.center/modules)
@@ -28,12 +35,6 @@
 - [Facebook](https://www.facebook.com/jamscenter)
 - [Twitter](https://www.twitter.com/jamscenter)
 - [Youtube](https://www.youtube.com/channel/UCss-to1CvzoUIoBNijuiLnA) 
-
-## Utility    
-* [Utility](https://github.com/JamsCenter/2AM/wiki/Utility-Index)
-* [Quick Access](https://github.com/JamsCenter/2AM/wiki/QuickAccess)
-* [API & Dev Tools](https://github.com/JamsCenter/2AM/wiki/Developer-Index)  
-
 
 
 ## Contact
