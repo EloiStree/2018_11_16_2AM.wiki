@@ -1,13 +1,10 @@
 # Index
 ## Current
 ### Projects
-- [Patreon Unity API](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
-- [Up-Way](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
-- [Painting Jam](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress)
-### Write Up
-- [Hello VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/)
-- [Patreon API](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)
-- [Hello Game Jam](https://github.com/JamsCenter/2017_07_24_HelloGameJam/wiki)
+- [Hello Virtual reality](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
+- [Up-Way](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress) [(External Link)](http://up-way.eu/)
+- [Painting Jam](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki/WriteUp)
+- [Patreon Unity API](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)
 
 ## Toolbox
 - [Toolbox](https://github.com/JamsCenter/2AM/wiki/Toolbox)
@@ -15,13 +12,16 @@
 - [Empty Project](https://github.com/JamsCenter/2AM/wiki/2017_07_24_EmptyProjects)
 
 ## 2 A.M. Links
-- [Patreon](https://goo.gl/Pdpmvh) 
-- [Wiki Research](https://goo.gl/0SHZAb) 
-- [Code Source](http://www.jams.center/patreonaccess/) 
+- [Video](https://www.youtube.com/channel/UCNF9z7L6bfkodhNWvnY5lsg)
+- [E-Learning Modules](http://Jams.center/modules)
+- [My Patreon](https://goo.gl/Pdpmvh) 
+- [About me](https://github.com/JamsCenter/2AM/blob/master/README.md) 
+### My Past
 - [Jams & Hacks List](http://www.jams.center/jamsAndHacks/) 
 - [Projects & Research List](http://www.jams.center/projectsandresearches/) 
+- [Workshop & Events](http://www.jams.center/workshop/) 
+### Others
 - [License & Credits](https://github.com/JamsCenter/2AM/wiki/License)
-- [Youtube](https://www.youtube.com/channel/UCNF9z7L6bfkodhNWvnY5lsg)   
 
 
 ## Jams.Center Links
