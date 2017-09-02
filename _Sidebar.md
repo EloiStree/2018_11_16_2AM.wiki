@@ -2,7 +2,7 @@
 ## Current
 ### Projects
 - [Hello Virtual reality](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
-- [Up-Way](https://github.com/JamsCenter/2AM/wiki/Project-WikiInProgress) [(External Link)](http://up-way.eu/)
+- [Up-Way](http://up-way.eu/)
 - [Painting Jam](https://github.com/JamsCenter/PaintingJam_EditionJan2017/wiki/WriteUp)
 - [Patreon Unity API](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)
 
