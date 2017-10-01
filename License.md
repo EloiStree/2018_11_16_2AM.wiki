@@ -1,6 +1,6 @@
  # License
 The idea is quite simple ;)         
-Be a member of the (Jams Center 2AM)[https://www.patreon.com/2AM] community and access to a (Creative commons license (by-nc-sa))[https://creativecommons.org/licenses/by-nc-sa/4.0/] for all my products.
+Be a member of the [Jams Center 2AM](https://www.patreon.com/2AM) community and access to a [Creative commons license (by-nc-sa)](https://creativecommons.org/licenses/by-nc-sa/4.0/) for all my products.
 
 ## Don't want to make part of the adventure
 You can still access all my opensource work online:      
