@@ -49,7 +49,6 @@ Not info
 
 ### Painting Jam (E 1-2)
 - [Raphaël Villegas](https://www.facebook.com/rvillustration/?fref=ts&__mref=message_bubble)
-- [Eloi Strée](http://www.jams.center/)
 - [Lea Rogliano](https://www.facebook.com/search/top/?q=Lea+Rogliano&init=public)
 - [Vladimir](http://www.vr-human.com/)
 - [Emile Sonnevled](http://emilesonneveld.be/category/portfolio/)
