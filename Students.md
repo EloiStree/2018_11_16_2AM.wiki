@@ -1,4 +1,4 @@
-# Technifutur: Unity Developper
+### Technifutur: Unity Developper
 - [BARUDY	Diego](https://www.linkedin.com/in/diego-barudy-65b4a6aa/)
 - [JARDON	Tristan](https://www.linkedin.com/in/tristan-jardon/)
 - [GENGLER	Corentin](https://www.linkedin.com/in/corentin-gengler/)    
@@ -12,7 +12,7 @@
 - [JAMART	Jérôme](https://www.linkedin.com/in/jeromejamart/)
 - [LOUITON	Valery](https://www.linkedin.com/in/valery-louiton-455a24153/)
 
-# TechnoBel: VR / Unity Initation (Oculus / Cardboard)
+### TechnoBel: VR / Unity Initation (Oculus / Cardboard)
 - Pascal	Decock
 - Nicolas	Hannecart
 - Nathan	Demortier
@@ -25,8 +25,13 @@
 - Jérémy	Désiron
 - Renaud	Pierrard
 
-# Technocité: VR Mentored Workshop
+### Technocité: VR Mentored Workshop
+Not info
+
+### Interface3: VR Initation (Gear VR)
 - http://www.if3projets.net/gamedev2/
+- Mounia	Senhaji
+- Sherazade	Benmrah
 - Nina	Mouhsine
 - Florence	Dawagne
 - Sarah	Laurent
@@ -39,27 +44,32 @@
 - Shania	Nseke-Nzinda
 - Carole	De Brouwer
 
-# Painting Jam E2
+### Technocité: VR / Unity Initation (Gear VR / Vive)
+Not info
 
-# Interface3: VR Initation (Gear VR)
+### Painting Jam (E 1-2)
+- [Raphaël Villegas](https://www.facebook.com/rvillustration/?fref=ts&__mref=message_bubble)
+- [Eloi Strée](http://www.jams.center/)
+- [Lea Rogliano](https://www.facebook.com/search/top/?q=Lea+Rogliano&init=public)
+- [Vladimir](http://www.vr-human.com/)
+- [Emile Sonnevled](http://emilesonneveld.be/category/portfolio/)
+- [Fabien Benetou](https://fabien.benetou.fr)
+- [Michiel Van Dyck](https://www.facebook.com/MeChiel.vandyck)
+- ...
 
-# Technocité: VR/Unity Initation (Gear VR / Vive)
+### Coding School / Molengeek: Camera 360 introduction
+http://molengeek.com/coding-school/
 
-# Painting Jam E1
-
-# Coding School / Molengeek: Camera 360 introduction
- -
-
-# VR Hackathon: VR Android introduction
+### VR Hackathon: VR Android introduction
 [Slide](https://goo.gl/cRgY0I)
-- Vassili van der Mersch <vassvdm@gmail.com>; 
-- Ben Van Aken <ben.vanaken@gmail.com>;
-- Zoubir Sefsaf <zsefsaf@yahoo.fr>;
-- Torsten Hemke <ipad@vr-iuw.com>;
-- Manuel Gajo <gajo.manuel@gmail.com>;
-- Colin B <colin.bounouar@gmail.com>;
-- Anne Collet <anne@lewagon.org>;
-- dimitri@victhorious.com;
-- Tim De Bleser <temporatim@gmail.com>;
+- Vassili van der Mersch
+- Ben Van Aken
+- Zoubir Sefsaf
+- Torsten Hemke
+- Manuel Gajo
+- Colin Bounouar
+- Anne Collet
+- Dimitri Victhorious
+- Tim De Bleser
  
 
